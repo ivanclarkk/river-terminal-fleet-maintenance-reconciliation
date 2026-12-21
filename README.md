@@ -1,7 +1,3 @@
-# river-terminal-fleet-maintenance-reconciliation
-
-
-
 # River Terminal Fleet & Diesel Rig Maintenance Reconciliation Pipeline
 
 An automated Python (`pandas`) and SQL (`sqlite3`) audit pipeline designed for river terminal logistics and heavy equipment fleets—reconciling daily rig maintenance logs (`diesel engines, hydraulic systems, crane/boom lifts, and filter intervals`) against vendor service and parts invoices.
