@@ -1,0 +1,6 @@
+work_order_id,terminal_dock,mechanic_name,mechanic_phone,logged_labor_hrs
+rig-2001,Convent_Dock_1,Derrick Hall,225-555-0162,8.5
+RIG-2002,Convent_Dock_1,Derrick Hall,225-555-0162,12.0
+RIG-2002,Convent_Dock_1,Derrick Hall,225-555-0162,12.0
+RIG-2003,Chalmette_Berth_3,Andre Davis,504-555-0184,6.0
+RIG-2004,StGabriel_Yard_2,Derrick Hall,225-555-0162,0
