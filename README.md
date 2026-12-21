@@ -1,6 +1,5 @@
 # river-terminal-fleet-maintenance-reconciliation
 
-• Automated Python & SQL reconciliation pipeline for river terminal rig maintenance and diesel fleet operations—detecting unbilled vendor repairs, engine-hour mismatches, and duplicate work orders.
 
 
 # River Terminal Fleet & Diesel Rig Maintenance Reconciliation Pipeline
