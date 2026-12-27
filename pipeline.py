@@ -12,6 +12,7 @@ bill = bill.drop(columns=pii_cols, errors="ignore")
 ops["work_order_id"] = ops["work_order_id"].astype(str).str.strip().str.upper()
 bill["work_order_id"] = bill["work_order_id"].astype(str).str.strip().str.upper()
 ops = ops.drop_duplicates(subset=["work_order_id"])
+bill = bill.drop_duplicates(subset=["work_order_id"])
 
 # 3. RECONCILE
 conn = sqlite3.connect(":memory:")
